@@ -3,7 +3,7 @@
   "private": true,
   "sideEffects": false,
   "type": "module",
-  "homepage": "https://bhushan7554.github.io/owlnestmedia",
+  "homepage": "https://github.com/owlnestmedia/owlnestmedia",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
